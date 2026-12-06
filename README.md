@@ -5,6 +5,21 @@
 
 适用于 **Poliigon Blender Addon v1.17.0**（Blender 2.83+，在 Blender 5.3 上验证通过）。
 
+## 汉化效果示例
+
+补丁覆盖主界面按钮、面板标签，以及官方 API 全部 **247 个分类**的三级下拉列表。部分对照：
+
+| 位置 | 原版（English） | 汉化后 |
+|---|---|---|
+| 主分类 | All Assets / All Models / All Textures | 全部素材 / 全部模型 / 全部贴图 |
+| 主分类 | All HDRIs / All Free | 全部 HDRI / 全部免费 |
+| 面板按钮 | Browse Assets / Search Assets / Filter | 浏览素材 / 搜索素材 / 筛选 |
+| 模型三级分类 | Bathroom / Furniture / Kitchen | 浴室 / 家具 / 厨房 |
+| 贴图三级分类 | Brick / Wood / Nature | 砖墙 / 木材 / 自然 |
+| HDRI 三级分类 | Coastal / Environment / Urban | 海岸 / 环境 / 城市 |
+
+> 分类中文名取自 Poliigon 官方分类 API 的全量快照，非逐词机翻。
+
 ---
 
 ## 这是补丁，不是插件本体
@@ -34,8 +49,9 @@
 4. 脚本会自动：
    - 扫描所有 Blender 版本的插件目录
    - 校验插件版本与补丁文件完整性（SHA256）
-   - 把原文件备份到 `D:\Downloads\WorkBuddy\poliigon-zh-backup_<时间戳>`
-   - 安装汉化并写入安装标记
+   - 把原文件备份到你的用户下载目录（`%USERPROFILE%\Downloads\poliigon-zh-backup_<时间戳>`）
+     - 若该目录不存在，则回退到补丁所在文件夹下的 `backup\`
+   - 安装汉化并写入安装标记（备份的实际路径记录在标记里，卸载时自动读取）
 5. 重启 Blender
 
 > 脚本检测到已安装汉化时会跳过，避免覆盖。如需重装，请先卸载。
