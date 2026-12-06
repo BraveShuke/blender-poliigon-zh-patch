@@ -20,6 +20,10 @@
 
 > 分类中文名取自 Poliigon 官方分类 API 的全量快照，非逐词机翻。
 
+<img width="1080" height="849" alt="plug截图3" src="https://github.com/user-attachments/assets/5723ac6d-54da-4100-b52a-63855273309b" />
+<img width="1080" height="849" alt="plug截图2" src="https://github.com/user-attachments/assets/56823df8-33ac-4003-b37f-091eeaf03366" />
+<img width="1080" height="849" alt="plug截图1" src="https://github.com/user-attachments/assets/5ed71a83-0a5c-4aa0-9fb7-e4225c3911ef" />
+
 ---
 
 ## 这是补丁，不是插件本体
